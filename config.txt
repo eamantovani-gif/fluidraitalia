@@ -1,5 +1,5 @@
 # File di configurazione
 utente=AMANTOVANI
-password=FLUIDRA80
+password=FLUIDRA79
 dir_bartender=C:\Scan
 chiave=1973
